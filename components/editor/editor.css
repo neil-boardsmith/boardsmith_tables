@@ -1,0 +1,58 @@
+/* Tiptap Editor Styles */
+.ProseMirror {
+  @apply focus:outline-none;
+}
+
+/* Show placeholder when editor is empty */
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: "Type '/' for commands...";
+  @apply text-gray-400 float-left h-0 pointer-events-none;
+}
+
+.ProseMirror h1 {
+  @apply text-3xl font-bold mb-4 text-gray-900;
+}
+
+.ProseMirror h2 {
+  @apply text-2xl font-bold mb-3 text-gray-900;
+}
+
+.ProseMirror h3 {
+  @apply text-xl font-semibold mb-2 text-gray-900;
+}
+
+.ProseMirror p {
+  @apply mb-4 text-gray-700;
+}
+
+.ProseMirror code {
+  @apply bg-gray-100 px-2 py-1 rounded text-sm font-mono text-gray-800;
+}
+
+/* Table Styles */
+.boardsmith-table {
+  @apply border-collapse w-full my-6;
+}
+
+.boardsmith-table th,
+.boardsmith-table td {
+  @apply border border-gray-300 px-4 py-2 min-w-[100px];
+}
+
+.boardsmith-table th {
+  @apply bg-gray-50 font-semibold text-left text-gray-900;
+}
+
+.boardsmith-table td {
+  @apply bg-white text-gray-700;
+}
+
+/* Selected cells */
+.boardsmith-table .selectedCell {
+  @apply bg-teal-50 border-teal-500;
+}
+
+/* Hover state */
+.boardsmith-table tr:hover td {
+  @apply bg-gray-50;
+}
